@@ -1,5 +1,5 @@
 {
- "cursor": "160837",
+ "cursor": "160896",
  "meetings": {
   "meeting:ibabs:gemeente:utrecht:023515a7-cdfc-4eaf-a82e-e7a8ec29e829": {
    "agenda": [
@@ -3572,5 +3572,5 @@
    "start_date": "2026-09-20T00:00:00Z"
   }
  },
- "snapshot_at": "2026-11-26T15:49:19.231377+00:00"
+ "snapshot_at": "2026-12-04T06:22:47.660858+00:00"
 }
